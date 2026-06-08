@@ -1,0 +1,28 @@
+/* Write your CSS here */
+.latest-match-card {
+  background-color: #0f172a;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  font-family: 'Bree Serif';
+}
+
+.latest-logo {
+  width: 200px;
+  align-self: center;
+  margin: 20px 0;
+}
+
+@media screen and (min-width: 768px) {
+  .latest-match-card {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .latest-logo {
+    margin: 0 30px;
+  }
+}
